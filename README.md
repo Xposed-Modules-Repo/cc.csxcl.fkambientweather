@@ -88,6 +88,15 @@ Captured on a OnePlus 13 running ColorOS Weather 17.9.4, with Shanghai selected 
 
 氛围天气可独立安装。桌面设置支持 Android 13 及以上。天气叠加已在 ColorOS 天气 17.9.4 验证，并核对了 17.9.10 的 Hook 锚点。使用同一签名的旧版可直接覆盖升级。
 
+## 桌面动态壁纸
+
+从桌面打开「氛围天气动态壁纸」，选好背景后点击「预览并设置壁纸」。在「固定天气特效」里单独选择雨、雪或其他效果，例如季风背景固定降雪。
+
+要让积雪和积水跟着图标、文件夹及小组件移动，在 LSPosed 勾选「系统桌面」`com.android.launcher`，重启桌面进程，将壁纸应用到主屏幕，再打开「与图标和小组件互动」。此开关默认关闭。升级后请检查新增作用域。桌面互动已在一加 15T 的 ColorOS 17.0.1.200、系统桌面 17.5.4 上验证。
+
+<img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/wallpaper-fixed-snow.jpg" width="420" alt="季风背景固定降雪 · Fixed snowfall over a monsoon background"><br>
+<sub>季风背景固定降雪 · Fixed snowfall over a monsoon background</sub>
+
 ## 反馈
 
 如果系统天气更新后「特效」入口消失，反馈时请附上机型、系统和天气版本，以及 LSPosed 中含 `FKAmbientWeather` 的日志。 [酷安开发者主页](https://www.coolapk.com/u/430423)
@@ -110,6 +119,12 @@ Captured on a OnePlus 13 running ColorOS Weather 17.9.4, with Shanghai selected 
 3. Stop the Weather app and open it again. Use **Effects** in its three-dot menu, or open the module from your launcher for the full settings.
 
 Ambient Weather installs as a standalone module. The settings app requires Android 13 or later. The overlay was tested with ColorOS Weather 17.9.4, and the hook targets were checked against 17.9.10. You can upgrade in place from an earlier version signed with the same certificate.
+
+### Desktop live wallpaper
+
+Open Ambient Weather from your launcher and select **Preview and set wallpaper**. Use **Fixed weather effect** to choose rain, snow, or another effect independently of the scene.
+
+For snow and water that move with icons, folders, and widgets, select the **System launcher** scope `com.android.launcher` in LSPosed, restart the launcher, apply the wallpaper to your home screen, and turn on **Interact with icons and widgets**. This setting is off by default. Check the added scope after upgrading. Home-screen interaction was tested on a OnePlus 15T with ColorOS 17.0.1.200 and System Launcher 17.5.4.
 
 ### Feedback
 
