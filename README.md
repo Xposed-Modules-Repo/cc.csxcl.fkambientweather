@@ -1,28 +1,30 @@
-# 氛围天气
+# 氛围天气 · Ambient Weather
 
 为 ColorOS 系统天气添加可交互的雨雪、花瓣、落叶、蝴蝶、风和玻璃起雾特效。可跟随当前城市实况，也可手动切换场景。安装后，在天气右上角的三点菜单选择「特效」。
 
-[下载 APK](https://github.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/releases/latest) · [实机截图与动图](#实机截图与动图) · [安装与启用](#安装与启用) · [反馈](#反馈)
+Adds interactive rain, snow, petals, falling leaves, butterflies, wind, and screen fog to ColorOS Weather. Match the current city's live weather or pick a scene yourself. Open **Effects** from Weather’s three-dot menu to get started.
+
+[下载 APK · Download APK](https://github.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/releases/latest) · [截图与动图 · Screenshots and GIFs](#实机截图与动图) · [安装与启用](#安装与启用) · [English guide](#english)
 
 ## 实机截图与动图
 
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/clear.jpg" width="180" alt="晴空，微风和蝴蝶"><br>
-      <b>晴空</b><br><sub>微风和蝴蝶</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/clear.jpg" width="180" alt="晴空 · Clear sky"><br>
+      <b>晴空 · Clear sky</b><br><sub>微风和蝴蝶 · A breeze and butterflies</sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/blossom.jpg" width="180" alt="花开，花瓣掠过温度和天气卡片"><br>
-      <b>花开</b><br><sub>花瓣掠过温度和天气卡片</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/blossom.jpg" width="180" alt="花开 · Blossoms"><br>
+      <b>花开 · Blossoms</b><br><sub>花瓣掠过温度和天气卡片 · Petals drift across the forecast</sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/autumn.jpg" width="180" alt="秋叶，暖色天空与飘落的叶片"><br>
-      <b>秋叶</b><br><sub>暖色天空与飘落的叶片</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/autumn.jpg" width="180" alt="秋叶 · Autumn leaves"><br>
+      <b>秋叶 · Autumn leaves</b><br><sub>暖色天空与飘落的叶片 · Falling leaves against a warm sky</sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/winter.jpg" width="180" alt="雪天，积雪落在文字和卡片边缘"><br>
-      <b>雪天</b><br><sub>积雪落在文字和卡片边缘</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/winter.jpg" width="180" alt="雪天 · Snow"><br>
+      <b>雪天 · Snow</b><br><sub>积雪落在文字和卡片边缘 · Snow settles on text and cards</sub>
     </td>
   </tr>
 </table>
@@ -30,25 +32,27 @@
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/rain-drips.gif" width="180" alt="季风，雨滴沿卡片边缘滑落" loading="lazy"><br>
-      <b>季风</b><br><sub>雨滴沿卡片边缘滑落</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/rain-drips.gif" width="180" alt="季风 · Monsoon" loading="lazy"><br>
+      <b>季风 · Monsoon</b><br><sub>雨滴沿卡片边缘滑落 · Rain runs off card edges</sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/petals-and-butterflies.gif" width="180" alt="花瓣与蝴蝶，随风穿过原生天气界面" loading="lazy"><br>
-      <b>花瓣与蝴蝶</b><br><sub>随风穿过原生天气界面</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/petals-and-butterflies.gif" width="180" alt="花瓣与蝴蝶 · Petals and butterflies" loading="lazy"><br>
+      <b>花瓣与蝴蝶 · Petals and butterflies</b><br><sub>随风穿过原生天气界面 · Drifting across the Weather screen</sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/snow-scroll.gif" width="180" alt="卡片积雪，预报滚动时，积雪跟着卡片移动" loading="lazy"><br>
-      <b>卡片积雪</b><br><sub>预报滚动时，积雪跟着卡片移动</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/snow-scroll.gif" width="180" alt="卡片积雪 · Snow on cards" loading="lazy"><br>
+      <b>卡片积雪 · Snow on cards</b><br><sub>预报滚动时，积雪跟着卡片移动 · Snow moves with the forecast cards</sub>
     </td>
     <td align="center" valign="top" width="25%">
-      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/fog-wipe.gif" width="180" alt="玻璃起雾，滑动擦开屏幕上的雾气" loading="lazy"><br>
-      <b>玻璃起雾</b><br><sub>滑动擦开屏幕上的雾气</sub>
+      <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/cc.csxcl.fkambientweather/HEAD/assets/screenshots/fog-wipe.gif" width="180" alt="玻璃起雾 · Screen fog" loading="lazy"><br>
+      <b>玻璃起雾 · Screen fog</b><br><sub>滑动擦开屏幕上的雾气 · Swipe to clear the fog</sub>
     </td>
   </tr>
 </table>
 
 画面取自一加 13 的 ColorOS 系统天气 17.9.4，使用上海市演示。
+
+Captured on a OnePlus 13 running ColorOS Weather 17.9.4, with Shanghai selected for the demo.
 
 ## 功能亮点
 
@@ -67,3 +71,23 @@
 ## 反馈
 
 如果系统天气更新后「特效」入口消失，反馈时请附上机型、系统和天气版本，以及 LSPosed 中含 `FKAmbientWeather` 的日志。 [酷安开发者主页](https://www.coolapk.com/u/430423)
+
+## English
+
+### Features
+
+- Match the current city’s live weather, choose a scene, or layer several effects.
+- Tap to shake off water or snow, drag to push snow aside, or swipe to clear fog. Tilt the scene manually or with your phone’s motion sensor.
+- **Use Ambient layout** rearranges the weather home screen and tints the sky and live weather card to match the scene. Switch it off to restore the original layout.
+
+### Installation
+
+1. Download and install the APK from Releases.
+2. In LSPosed, enable the module and select the Weather scope `com.coloros.weather2`.
+3. Stop the Weather app and open it again. Use **Effects** in its three-dot menu, or open the module from your launcher for the full settings.
+
+Ambient Weather installs as a standalone module. The settings app requires Android 13 or later. The overlay was tested with ColorOS Weather 17.9.4, and the hook targets were checked against 17.9.10. You can upgrade in place from 0.5.5 signed with the same certificate.
+
+### Feedback
+
+If **Effects** disappears after a Weather update, include your device model, ColorOS and Weather versions, and any LSPosed log entries containing `FKAmbientWeather`. [Developer profile on Coolapk](https://www.coolapk.com/u/430423)
