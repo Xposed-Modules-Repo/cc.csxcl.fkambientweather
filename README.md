@@ -90,6 +90,8 @@ Captured on a OnePlus 13 running ColorOS Weather 17.9.4, with Shanghai selected 
 
 ## 桌面动态壁纸
 
+**透明叠层（0.7.2）** 可在现有静态或动态壁纸上叠加雨雪、落叶等特效。在 LSPosed 勾选「系统桌面」`com.android.launcher` 并重启桌面进程，再从壁纸设置开启「保留原有桌面壁纸（透明叠层）」。桌面叠层在锁屏后暂停，返回桌面时恢复。
+
 从桌面打开「氛围天气动态壁纸」，选好背景后点击「预览并设置壁纸」。在「固定天气特效」里单独选择雨、雪或其他效果，例如季风背景固定降雪。
 
 要让积雪和积水跟着图标、文件夹及小组件移动，在 LSPosed 勾选「系统桌面」`com.android.launcher`，重启桌面进程，将壁纸应用到主屏幕，再打开「与图标和小组件互动」。此开关默认关闭。升级后请检查新增作用域。桌面互动已在一加 15T 的 ColorOS 17.0.1.200、系统桌面 17.5.4 上验证。
@@ -121,6 +123,8 @@ Captured on a OnePlus 13 running ColorOS Weather 17.9.4, with Shanghai selected 
 Ambient Weather installs as a standalone module. The settings app requires Android 13 or later. The overlay was tested with ColorOS Weather 17.9.4, and the hook targets were checked against 17.9.10. You can upgrade in place from an earlier version signed with the same certificate.
 
 ### Desktop live wallpaper
+
+**Transparent overlay (0.7.2)** adds rain, snow, falling leaves, and other effects over your existing static or live wallpaper. Select the **System launcher** scope `com.android.launcher` in LSPosed, restart the launcher, then turn on **Keep existing home wallpaper (transparent overlay)** in wallpaper settings. The overlay pauses on the lock screen and resumes when you return to Home.
 
 Open Ambient Weather from your launcher and select **Preview and set wallpaper**. Use **Fixed weather effect** to choose rain, snow, or another effect independently of the scene.
 
